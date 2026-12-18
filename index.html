@@ -51,6 +51,7 @@
           <li><a href="#de-ce-noi">De ce noi</a></li>
           <li><a href="#recenzii">Recenzii</a></li>
           <li><a href="pages/blog/index.html">Blog</a></li>
+          <li><a href="#produse" class="nav__cta">Comandă</a></li>
         </ul>
       </nav>
       <button class="nav__hamburger" id="navToggle" aria-label="Deschide meniu" aria-expanded="false">
@@ -61,38 +62,37 @@
 
   <!-- Hero -->
   <section class="hero">
-    <div class="container">
-      <div class="hero__badge">✨ Calitate Premium · Fabricat cu dragoste</div>
-      <h1 class="hero__title">
-        Povestea <span class="accent-pink">ei</span> și<br>
-        povestea <span class="accent-blue">lui</span><br>
-        merită să fie amintite.
-      </h1>
-      <p class="hero__subtitle">
-        Albume foto premium pentru bebeluși — cadoul perfect la naștere, conceput pentru părinți ocupați care vor să păstreze fiecare moment din primul an de viață.
-      </p>
-      <div class="hero__actions">
-        <a href="#produse" class="btn btn--pink">Vezi albumele</a>
-        <a href="#galerie" class="btn btn--outline">Galerie foto</a>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__badge">Album foto premium · 100 Lei</p>
+        <h1 class="hero__title">
+          Povestea <span class="accent-pink">ei</span> și
+          povestea <span class="accent-blue">lui</span>
+          merită să fie amintite.
+        </h1>
+        <p class="hero__subtitle">
+          Albume foto premium pentru bebeluși — cadoul perfect la naștere, conceput pentru părinți ocupați care vor să păstreze fiecare moment din primul an de viață.
+        </p>
+        <div class="hero__actions">
+          <a href="#produse" class="btn btn--pink">Vezi albumele</a>
+          <a href="#galerie" class="btn btn--outline">Galerie foto</a>
+        </div>
+        <ul class="hero__facts">
+          <li>42 de pagini</li>
+          <li>Copertă catifelată</li>
+          <li>Legătură cusută</li>
+        </ul>
       </div>
 
-      <div class="hero__albums">
-        <div class="hero__album-card pink">
-          <img class="hero__album-thumb" src="assets/images/album_roz/album-foto-bebelusi-roz-1.jpg" alt="Album foto premium pentru bebeluși Povestea Mea, varianta roz pentru fetițe" width="1600" height="1066" fetchpriority="high" />
-          <div class="hero__album-info">
-            <div class="hero__album-name">Povestea Mea</div>
-            <div class="hero__album-color">Roz · PXL-2</div>
-            <div class="hero__album-price">100 Lei</div>
-          </div>
-        </div>
-        <div class="hero__album-card blue">
-          <img class="hero__album-thumb" src="assets/images/album_albastru/album-foto-bebelusi-albastru-1.jpg" alt="Album foto premium pentru bebeluși Povestea Mea, varianta albastru pentru băieței" width="1600" height="1066" fetchpriority="high" />
-          <div class="hero__album-info">
-            <div class="hero__album-name">Povestea Mea</div>
-            <div class="hero__album-color">Albastru · PXL-1</div>
-            <div class="hero__album-price">100 Lei</div>
-          </div>
-        </div>
+      <div class="hero__media">
+        <a class="hero__print hero__print--blue" href="pages/album-foto-bebelusi-albastru.html">
+          <img src="assets/images/album_albastru/album-foto-bebelusi-albastru-1.jpg" alt="Album foto premium pentru bebeluși Povestea Mea, varianta albastru pentru băieței" width="1600" height="1066" fetchpriority="high" />
+          <span class="hero__tag">Albastru · 100 Lei</span>
+        </a>
+        <a class="hero__print hero__print--pink" href="pages/album-foto-bebelusi-roz.html">
+          <img src="assets/images/album_roz/album-foto-bebelusi-roz-1.jpg" alt="Album foto premium pentru bebeluși Povestea Mea, varianta roz pentru fetițe" width="1600" height="1066" fetchpriority="high" />
+          <span class="hero__tag">Roz · 100 Lei</span>
+        </a>
       </div>
     </div>
   </section>
@@ -112,11 +112,11 @@
         <div class="product-card">
           <a href="pages/album-foto-bebelusi-roz.html" class="product-card__cover">
             <img src="assets/images/album_roz/album-foto-bebelusi-roz-1.jpg" alt="Album foto pentru bebeluși Povestea Mea roz, copertă catifelată pentru fetițe" width="1600" height="1066" loading="lazy" />
-            <div class="product-card__badge">⭐ 5.0 / 5</div>
+            <div class="product-card__badge">★ 5.0 / 5</div>
           </a>
           <div class="product-card__body">
             <div class="product-card__name"><a href="pages/album-foto-bebelusi-roz.html">Povestea Mea — Roz</a></div>
-            <div class="product-card__tagline">Album foto premium pentru fetițe · PXL-2 · <a href="pages/album-foto-bebelusi-roz.html" style="color: var(--pink-dark); text-decoration: underline;">Vezi detalii</a></div>
+            <div class="product-card__tagline">Album foto premium pentru fetițe · PXL-2 · <a class="product-card__link" href="pages/album-foto-bebelusi-roz.html">Vezi detalii</a></div>
             <div class="product-card__specs">
               <div class="spec">
                 <div class="spec__value">42</div>
@@ -139,14 +139,14 @@
         </div>
 
         <!-- Albastru -->
-        <div class="product-card">
+        <div class="product-card product-card--blue">
           <a href="pages/album-foto-bebelusi-albastru.html" class="product-card__cover">
             <img src="assets/images/album_albastru/album-foto-bebelusi-albastru-1.jpg" alt="Album foto pentru bebeluși Povestea Mea albastru, copertă catifelată pentru băieței" width="1600" height="1066" loading="lazy" />
-            <div class="product-card__badge">⭐ 5.0 / 5</div>
+            <div class="product-card__badge">★ 5.0 / 5</div>
           </a>
           <div class="product-card__body">
             <div class="product-card__name"><a href="pages/album-foto-bebelusi-albastru.html">Povestea Mea — Albastru</a></div>
-            <div class="product-card__tagline">Album foto premium pentru băieței · PXL-1 · <a href="pages/album-foto-bebelusi-albastru.html" style="color: var(--blue-dark); text-decoration: underline;">Vezi detalii</a></div>
+            <div class="product-card__tagline">Album foto premium pentru băieței · PXL-1 · <a class="product-card__link" href="pages/album-foto-bebelusi-albastru.html">Vezi detalii</a></div>
             <div class="product-card__specs">
               <div class="spec">
                 <div class="spec__value">42</div>
@@ -163,7 +163,7 @@
             </div>
             <div class="product-card__footer">
               <div class="product-card__price">100 Lei <span>/ buc.</span></div>
-              <a href="https://www.emag.ro/album-foto-premium-pentru-bebelusi-povestea-mea-albastru-210-x-210-mm-pxl-1/pd/DT7LCVYBM/" target="_blank" rel="noopener" class="btn btn--pink btn--small">Comandă pe eMAG</a>
+              <a href="https://www.emag.ro/album-foto-premium-pentru-bebelusi-povestea-mea-albastru-210-x-210-mm-pxl-1/pd/DT7LCVYBM/" target="_blank" rel="noopener" class="btn btn--blue btn--small">Comandă pe eMAG</a>
             </div>
           </div>
         </div>
@@ -178,24 +178,24 @@
       <div class="section-header">
         <p class="section-header__label">Galerie foto</p>
         <h2 class="section-header__title">Vezi albumele foto pentru bebeluși în detaliu</h2>
-        <p class="section-header__sub">Apasă pe orice imagine pentru a o mări.</p>
+        <p class="section-header__sub">Urmărește clipul, apoi apasă pe orice imagine pentru a o mări.</p>
       </div>
 
       <!-- Tabs -->
-      <div class="gallery__tabs">
-        <button class="gallery__tab is-active" data-tab="roz">Album Roz</button>
-        <button class="gallery__tab" data-tab="albastru">Album Albastru</button>
+      <div class="gallery__tabs" role="tablist" aria-label="Alege albumul">
+        <button class="gallery__tab is-active" data-tab="roz" role="tab" aria-selected="true" aria-controls="tab-roz">Album Roz</button>
+        <button class="gallery__tab gallery__tab--blue" data-tab="albastru" role="tab" aria-selected="false" aria-controls="tab-albastru">Album Albastru</button>
       </div>
 
       <!-- Roz -->
-      <div class="gallery__panel is-active" id="tab-roz">
+      <div class="gallery__panel is-active" id="tab-roz" role="tabpanel">
         <div class="gallery__video-wrap">
           <video controls playsinline preload="none"
                  poster="assets/images/album_roz/album-foto-bebelusi-roz-1.jpg">
             <source src="assets/images/album_roz/album-foto-bebelusi-roz-video.mp4" type="video/mp4" />
           </video>
         </div>
-        <div class="gallery__grid">
+        <div class="gallery__grid gallery__grid--featured">
           <img src="assets/images/album_roz/album-foto-bebelusi-roz-1.jpg" alt="Pagini interioare album foto bebeluși roz Povestea Mea (1)" width="1600" height="1066" loading="lazy" />
           <img src="assets/images/album_roz/album-foto-bebelusi-roz-2.jpg" alt="Pagini interioare album foto bebeluși roz Povestea Mea (2)" width="1600" height="1066" loading="lazy" />
           <img src="assets/images/album_roz/album-foto-bebelusi-roz-3.jpg" alt="Pagini interioare album foto bebeluși roz Povestea Mea (3)" width="1600" height="1066" loading="lazy" />
@@ -209,14 +209,14 @@
       </div>
 
       <!-- Albastru -->
-      <div class="gallery__panel" id="tab-albastru">
+      <div class="gallery__panel" id="tab-albastru" role="tabpanel">
         <div class="gallery__video-wrap">
           <video controls playsinline preload="none"
                  poster="assets/images/album_albastru/album-foto-bebelusi-albastru-1.jpg">
             <source src="assets/images/album_albastru/album-foto-bebelusi-albastru-video.mp4" type="video/mp4" />
           </video>
         </div>
-        <div class="gallery__grid">
+        <div class="gallery__grid gallery__grid--featured">
           <img src="assets/images/album_albastru/album-foto-bebelusi-albastru-1.jpg"  alt="Pagini interioare album foto bebeluși albastru Povestea Mea (1)"  width="1600" height="1066" loading="lazy" />
           <img src="assets/images/album_albastru/album-foto-bebelusi-albastru-2.jpg"  alt="Pagini interioare album foto bebeluși albastru Povestea Mea (2)"  width="1600" height="1066" loading="lazy" />
           <img src="assets/images/album_albastru/album-foto-bebelusi-albastru-3.jpg"  alt="Pagini interioare album foto bebeluși albastru Povestea Mea (3)"  width="1600" height="1066" loading="lazy" />
@@ -253,22 +253,22 @@
       </div>
       <div class="why__grid">
         <div class="why-card">
-          <div class="why-card__icon">📸</div>
+          <div class="why-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
           <div class="why-card__title">Mai mult loc pentru fotografii</div>
           <div class="why-card__text">Am redus textul la minim — pentru că pozele spun povestea mai bine decât orice cuvinte.</div>
         </div>
         <div class="why-card">
-          <div class="why-card__icon">🎨</div>
+          <div class="why-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2s-1-1.6-1-2.6 1-1.4 2-1.4h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></div>
           <div class="why-card__title">Culori vii, imprimare premium</div>
           <div class="why-card__text">Imagini imprimate cu rezoluție înaltă și culori vibrante care rezistă în timp.</div>
         </div>
         <div class="why-card">
-          <div class="why-card__icon">🪡</div>
+          <div class="why-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 3v18M11 8h6M11 12h6"/></svg></div>
           <div class="why-card__title">Copertă moale cu textură catifelată</div>
           <div class="why-card__text">Materialul plus oferă un aspect premium și o senzație plăcută la atingere.</div>
         </div>
         <div class="why-card">
-          <div class="why-card__icon">📐</div>
+          <div class="why-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M7 7l-2 1M7 11l-2 1M7 15l-2 1M11 4h8v16h-8"/></svg></div>
           <div class="why-card__title">Legătură cusută, durabilă</div>
           <div class="why-card__text">Paginile nu se desprind — albumul rezistă pentru generații întregi.</div>
         </div>
@@ -346,7 +346,10 @@
     <div class="container">
       <h2 class="cta__title">Salvează fiecare zâmbet, fiecare pas.</h2>
       <p class="cta__sub">Comandă acum albumul premium pentru bebelușul tău și păstrează amintirile pentru totdeauna.</p>
-      <a href="#produse" class="btn btn--white">Alege albumul — 100 Lei</a>
+      <div class="cta__actions">
+        <a href="https://www.emag.ro/album-foto-premium-pentru-bebelusi-povestea-mea-roz-210-x-210-mm-pxl-2/pd/DJ7LCVYBM/" target="_blank" rel="noopener" class="btn btn--white">Albumul roz — 100 Lei</a>
+        <a href="https://www.emag.ro/album-foto-premium-pentru-bebelusi-povestea-mea-albastru-210-x-210-mm-pxl-1/pd/DT7LCVYBM/" target="_blank" rel="noopener" class="btn btn--white btn--white-blue">Albumul albastru — 100 Lei</a>
+      </div>
     </div>
   </section>
 

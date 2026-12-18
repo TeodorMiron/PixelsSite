@@ -1,3 +1,2 @@
-# Git LFS tracking — video only (GitHub Pages does not support LFS for images)
-*.mp4 filter=lfs diff=lfs merge=lfs -text
-*.mov filter=lfs diff=lfs merge=lfs -text
+# Fără Git LFS: GitHub Pages nu servește fișierele LFS (livrează doar pointerul text),
+# așa că videoclipurile (~3 MB) se păstrează ca fișiere git obișnuite.
